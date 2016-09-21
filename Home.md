@@ -1,0 +1,2 @@
+
+Jean, 25 ans, si à l’époque où je faisais mon [auto-école](http://www.challenges.fr/france/20150706.CHA7633/pour-ou-contre-le-classement-des-auto-ecoles.html) j’avais le choix, ben j’aurais pris le temps de bien choisir mon école. Un peu plus d’informations en main, ça n’aurait pas été de refus pour choisir dans quel établissement on se serait senti à l’aise pour notre apprentissage.
